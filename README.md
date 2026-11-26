@@ -17,7 +17,7 @@ This content is usually created in with the programming languages and frameworks
 - 🐦:[Twitter](https://twitter.com/gennaro_tangari)
 
 #### Skills
-[![My Skills](https://skillicons.dev/icons?i=ai,apple,bash,c,cpp,cs,cloudflare,docker,git,github,grafana,instagram,kubernetes,linkedin,linux,postman,prometheus,raspberrypi,selenium,swift,ubuntu,vim)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=ai,apple,bash,c,cpp,cloudflare,cmake,docker,git,github,grafana,instagram,kubernetes,latex,linkedin,linux,md,neovim,obsidian,postman,prometheus,py,raspberrypi,selenium,swift,ubuntu,vim)](https://skillicons.dev)
 
 <!--
 **getangar/getangar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
